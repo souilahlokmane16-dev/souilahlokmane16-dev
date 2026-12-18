@@ -1,4 +1,4 @@
-::: {align="center"}
+ ::: {align="center"}
 <!-- CYBER / NEON HEADER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:0B1B3A,70:123B66,100:00E5FF&height=220&section=header&text=LOKMANE%20SOUILAH&fontSize=42&fontColor=EAFBFF&animation=fadeIn&fontAlignY=36&desc=ELECTRONICS%20STUDENT%20%7C%20AI%20%7C%20PROGRAMMING%20%7C%20HARDWARE&descSize=14&descAlignY=58" width="100%" alt="Cyber blue profile banner"/>{=html}
 <a href="https://github.com/souilahlokmane16-dev">{=html} <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=650&lines=Electronics+Student+at+INELEC;Interested+in+Artificial+Intelligence;Interested+in+Programming+%26+Hardware;Always+Learning.+Always+Building." alt="Typing introduction"/>{=html} </a>{=html}
