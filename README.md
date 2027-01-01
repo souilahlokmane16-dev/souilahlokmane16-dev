@@ -27,18 +27,24 @@
 
 ---
 
-## 👨‍💻 About Me
+👨‍💻 About Me
 
-I'm **Lokmane Souilah**, a Full-Stack Developer from **Algeria 🇩🇿**, passionate about building modern websites and digital experiences.
+I'm Lokmane Souilah, an Electrical & Electronics Engineering student at INELEC (IGEE) from Algeria 🇩🇿.
 
-I enjoy transforming ideas into functional applications, exploring new technologies, and developing solutions that combine creativity with technology.
+I'm interested in technology, innovation, and exploring the intersection of engineering and software development.
 
-- 💻 Full-Stack Web Development
-- 🌐 Responsive Website Development
-- ☁️ Cloudflare & Workers
-- 🤖 AI Development & AI-powered tools
-- 🐍 Python Programming
-- 🚀 Always learning and building new projects
+🚀 My Interests
+
+- ⚡ Electrical & Electronics Engineering
+- 🤖 Artificial Intelligence & Machine Learning
+- 🌐 Web Development
+- 🔧 Embedded Systems & Robotics
+
+💡 What Drives Me
+
+I'm passionate about learning new technologies, experimenting with ideas, solving problems, and building useful projects.
+
+Always learning, experimenting, and building new projects.
 
 ---
 
