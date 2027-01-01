@@ -4,7 +4,7 @@
   <img src="./assets/profile.webp" alt="Lokmane Souilah" width="150" />
 
   <h1>Lokmane Souilah</h1>
-  <h3>Full-Stack Developer | AI Enthusiast | Cloudflare Developer</h3>
+  <h3>Electrical & Electronics Engineering student at INELEC</h3>
 
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Modern+Web+Experiences;Turning+Ideas+Into+Real+Projects;Exploring+AI+And+Cloud+Technologies;Creating+With+Cloudflare+Workers" alt="Typing SVG" />
 
