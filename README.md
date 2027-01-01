@@ -1,98 +1,167 @@
-  <h1 align="center">Hi 👋, I'm Lokmane Souilah</h1>
+ 
+<div align="center">
 
-<h3 align="center">
-  Electronics Student | Artificial Intelligence Enthusiast
-</h3>
+  <img src="./assets/profile.webp" alt="Lokmane Souilah" width="150" />
 
-<p align="center">
-  <img src="./assets/profile.webp" alt="Lokmane Souilah" width="190" />
-</p>
+  <h1>Lokmane Souilah</h1>
+  <h3>Full-Stack Developer | AI Enthusiast | Cloudflare Developer</h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Electronics+Student;Interested+in+Artificial+Intelligence;Learning+Python+Programming;Learning+C+Programming;Exploring+Arduino+and+Electronics" />
-</p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Modern+Web+Experiences;Turning+Ideas+Into+Real+Projects;Exploring+AI+And+Cloud+Technologies;Creating+With+Cloudflare+Workers" alt="Typing SVG" />
+
+  <br/>
+
+  <a href="https://lokmane.lokmaneelectronic.workers.dev/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-38BDF8?style=for-the-badge&logo=cloudflare&logoColor=white" />
+  </a>
+  <a href="mailto:souilahlokmane@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-64748B?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+
+  <br/><br/>
+
+  <img src="https://img.shields.io/badge/Location-Algeria-0F766E?style=flat-square" />
+  <img src="https://img.shields.io/badge/Focus-Full--Stack%20Development-1D4ED8?style=flat-square" />
+  <img src="https://img.shields.io/badge/Interest-Artificial%20Intelligence-6D28D9?style=flat-square" />
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-Hello! I'm Lokmane Souilah, an Electronics student from Algeria 🇩🇿.
+I'm **Lokmane Souilah**, a Full-Stack Developer from **Algeria 🇩🇿**, passionate about building modern websites and digital experiences.
 
-I am passionate about technology, programming, and innovation. 
-I am particularly interested in Artificial Intelligence and its applications in the world of electronics.
+I enjoy transforming ideas into functional applications, exploring new technologies, and developing solutions that combine creativity with technology.
 
-I enjoy learning new technologies and understanding how hardware and software work together.
-
-My goal is to continuously develop my technical knowledge and build a strong foundation in electronics and programming.
-
-- 🎓 Electronics Student
-- 🇩🇿 From Algeria
-- 🤖 Interested in Artificial Intelligence
-- 💻 Interested in Programming
-- ⚡ Passionate about Electronics
-- 🚀 Always learning and improving
+- 💻 Full-Stack Web Development
+- 🌐 Responsive Website Development
+- ☁️ Cloudflare & Workers
+- 🤖 AI Development & AI-powered tools
+- 🐍 Python Programming
+- 🚀 Always learning and building new projects
 
 ---
 
-## 🛠️ My Skills
+## 🛠️ Tech Stack & Skills
+
+<div align="center">
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js" />
+
+### Programming & Tools
+
+<img src="https://skillicons.dev/icons?i=python,git,github" />
+
+### Cloud & Deployment
+
+<img src="https://skillicons.dev/icons?i=cloudflare" />
+
+</div>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,arduino" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-Learning-A8B9CC?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/Arduino-Learning-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
-</p>
-
----
-
-## 🎯 Areas of Interest
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Electronics-007ACC?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Programming-00599C?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Embedded_Systems-00979D?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Technology-000000?style=for-the-badge&logo=tech&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI%20Development-6D28D9?style=for-the-badge&logo=openai&logoColor=white" />
 </p>
 
 ---
 
-## 📚 Currently Learning
+## 🚀 Featured Projects
 
-- Python Programming
-- C Programming
-- Arduino
-- Electronics Fundamentals
-- Artificial Intelligence Fundamentals
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏫 Al Ofuq School
+
+A school website project designed to present educational information and services online.
+
+<a href="https://alofuq-school.lovable.app">
+  <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Website-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🦷 Dental Clinic Website
+
+A dental clinic website project providing visitors with an online introduction to the clinic.
+
+<a href="https://lokmanesouilah.netlify.app">
+  <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Website-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🌐 Personal Website
+
+<div align="center">
+
+  <h3>Explore My Portfolio</h3>
+
+  Discover my work, projects, skills, and development journey.
+
+  <a href="https://lokmane.lokmaneelectronic.workers.dev/">
+    <img src="https://img.shields.io/badge/OPEN%20MY%20PORTFOLIO-38BDF8?style=for-the-badge&logo=cloudflare&logoColor=white" />
+  </a>
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=souilahlokmane16-dev&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9" />
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=souilahlokmane16-dev&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" />
+
+  <br/><br/>
+
+  <img width="70%" src="https://streak-stats.demolab.com?user=souilahlokmane16-dev&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
+
+  <br/><br/>
+
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=souilahlokmane16-dev&bg_color=0D1117&color=C9D1D9&line=38BDF8&point=FFFFFF&area=true&hide_border=true" />
+
+</div>
 
 ---
 
 ## 📫 Contact Me
 
-<p align="center">
-  <a href="mailto:souilahlokmane16@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Lokmane%20Souilah-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="mailto:souilahlokmane16@gmail.com">
-    souilahlokmane16@gmail.com
+  <a href="mailto:souilahlokmane@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-souilahlokmane%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-</p>
+
+  <br/><br/>
+
+  <a href="https://lokmane.lokmaneelectronic.workers.dev/">
+    <img src="https://img.shields.io/badge/Website-My%20Portfolio-38BDF8?style=for-the-badge&logo=cloudflare&logoColor=white" />
+  </a>
+
+</div>
 
 ---
 
-<h3 align="center">
-  "Learning Today, Innovating Tomorrow." 🚀
-</h3>
+<div align="center">
 
-<p align="center">
-  Thank you for visiting my GitHub profile!
-</p>
+  <h3>✨ Build With Purpose. Learn Without Limits. Keep Creating. ✨</h3>
+
+  **Thanks for visiting my GitHub profile!**
+
+</div>
